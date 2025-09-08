@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter Tight', sans-serif;
+}
+body {
+  line-height: 1.6;
+  color: #333;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar {
+  background-color: #F8F7F5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  margin: 1rem;
+  background-color: #fff;
+  border-radius: 50px;
+}
+
+.header .logo {
+  width: 150px;
+  height: 40px;
+}
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background: url('./images/Background.png') no-repeat center/cover;
+  color: white;
+  margin: 1rem;
+  height: 100vh;
+  border-radius: 20px;
+  background-color: #F8F7F5;
+}
+.hero-content {
+  max-width: 65%;
+}
+
+.tagline {
+  font-size: 22px;
+}
+
+.tagline-1 {
+  color: #49F6CF;
+}
+.tagline-2 {
+  color: #FFBE45;
+}
+.tagline-3 {
+  color: #51D5FF;
+}
+.hero h1 {
+  font-size: 55px;
+  line-height: 1.2;
+  margin: 1rem 0;
+}
+
+.desc {
+  font-size: 20px;
+  font-weight: 500;
+}
+.signup-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 360px;
+  height: full;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.signup-card h3 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #000;
+  font-weight: 600;
+}
+
+.signup-card label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.7rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  background-color: #F9F9F9;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.signup-card input:focus {
+  border-color: #008060;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-group {
+  flex: 1;
+}
+
+.signup-card button {
+  background: #39BB9D;
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+.signup-card button:hover {
+  background: #1a9d69;
+}
+
+.for-whom {
+  background-color: #fff;
+}
+
+.for-sellers, .for-buyers {
+  margin: 2rem;
+  padding: 2rem;
+  background-color: #F8F7F5;
+  display: flex;
+  gap: 100px;
+  border-radius: 20px;
+  justify-content: center;
+}
+
+.sellers-image img, .buyers-image img{
+  height: 400px;
+}
+
+.sellers-content h1, .buyers-content h1 {
+  font-size: 35px;
+  margin-top: 20px;
+}
+
+.points {
+  margin-top: 30px;
+}
+
+.point1, .point2, .point3, .point4 {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.points img  {
+  background-color: #fff;
+  padding: 0.5rem;
+  height: 40px;
+  border-radius: 30px;
+}
+
+.why-bazaar {
+  background-color: #F8F7F5;
+  text-align: center;
+  padding: 4rem;
+}
+
+.why-bazaar h1 {
+  font-size: 48px;
+}
+
+.why-bazaar .cards {
+  display: flex;
+  margin-top: 50px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.card1 img, .card2 img, .card3 img, .card4 img {
+  background-color: #F8F7F5;
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.card1, .card2, .card3, .card4 {
+  background-color: #fff;
+  border: 1px solid #d6d6d6;
+  border-radius: 14px;
+  padding: 1rem;
+  flex: 1;
+}
+
+.cards h4 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.cards p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.cta-section {
+  background-color: #F8F7F5;
+  padding-bottom: 2rem;
+}
+
+.cta-bg {
+  margin: 0 4rem;
+  padding: 2rem;
+  background-color: #39BB9D;
+  border-radius: 15px;
+  background-image: url(./images/cta-bg.svg);
+  color: #fff;
+  display: flex;
+  gap: 140px;
+}
+
+
+.cta-content h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.final-call {
+  display: flex;
+  gap: 40px;
+  max-width: 80%;
+}
+
+.final-call h3 {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.final-call p {
+  font-size: 14px;
+}
+
+.cta-button button {
+  padding: 1rem 2rem;
+  background-color: #004257;
+  border-radius: 50px;
+  outline: none;
+  border: none;
+  color: #fff;
+  width: 80%;
+  margin-top: 20px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 4rem;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.footer-logo {
+  height: 40px;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem; 
+}
+
+.footer-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+footer .button {
+  background-color: #39BB9D;
+  padding: 0.7rem 2rem;
+  font-weight: 500;
+  color: #fff;
+  border-radius: 40px;
+}
+
+.copyright {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    display: flex;
+    height: auto;
+    gap: 30px;
+  }
+  .hero-content {
+    max-width: 50%;
+  }
+  .tagline {
+    font-size: 15px;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .desc {
+    font-size: 14px;
+  }
+  .sellers-image img, .buyers-image img {
+    height: 350px;
+  }
+  .for-sellers {
+    gap: 20px;
+  }
+  .sellers-content h1, .buyers-content h1 {
+    font-size: 30px;
+  }
+  .points {
+    margin-top: 14px;
+  }
+  .for-buyers {
+    gap: 20px;
+  }
+  .why-bazaar {
+    padding: 1rem;
+    padding-bottom: 2rem;
+  }
+  .cta-bg {
+    margin: 0 2rem;
+    gap: 50px;
+  }
+  .cta-content h1 {
+    font-size: 30px;
+  }
+  .final-call {
+    max-width: 100%;
+  }
+  .footer {
+    padding: 1.5rem 2rem;
+  }
+  .footer-logo {
+    height: 25px;
+  }
+  .footer-links {
+    font-size: 12px;
+  }
+  footer .button {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem;
+  }
+
+  .header .logo {
+    width: 100px;
+    height: 20px;
+  }
+  .contact {
+    font-size: 12px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+  }
+  .tagline {
+    font-size: 18px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .signup-card {
+    padding: 1rem;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  .why-bazaar .cards {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .for-sellers, 
+  .for-buyers {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .for-sellers .sellers-image {
+    order: 1;
+  }
+  .for-sellers .sellers-content {
+    order: 2;
+  }
+
+  .for-buyers .buyers-image {
+    order: 1;
+  }
+  .for-buyers .buyers-content {
+    order: 2;
+  }
+
+  .sellers-image img,
+  .buyers-image img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+  .why-bazaar h1 {
+    font-size: 32px;
+  }
+  .cta-content h1 {
+    font-size: 38px;
+  }
+  .cta-bg {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 1rem;
+  }
+  .cta-button button {
+    width: 100%;
+  }
+
+  .final-call {
+    flex-direction: column;
+    text-align: center;
+  }
+  footer {
+    flex-direction: column;
+  }
+
+  .footer-logo {
+    height: 50px;
+    margin-bottom: 30px
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px
+  }
+  footer .button {
+    width: 100%;
+    text-align: center;
+  }
+}
